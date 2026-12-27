@@ -4,6 +4,8 @@ React single-page app for Web Engineering / Frontend Development, Assignment 01 
 
 **Author:** Hadia Naveed (241457, BSAI-F24-B)
 
+**Live site:** https://hadiaanaveed.github.io/task-dashboard/
+
 ## Features
 - Add, complete, reopen and delete tasks with Low / Medium / High priority
 - Filter by status and priority
